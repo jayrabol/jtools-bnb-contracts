@@ -1,0 +1,16 @@
+{
+  "name": "jtools-bnb-contracts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ERC-20 token templates used by J Tools Token Creator on BNB Smart Chain (BSC).",
+  "type": "module",
+  "scripts": {
+    "compile": "node scripts/compile.mjs",
+    "token-info": "node scripts/token-info.mjs"
+  },
+  "devDependencies": {
+    "@openzeppelin/contracts": "5.1.0",
+    "solc": "0.8.28"
+  },
+  "license": "SEE LICENSE IN LICENSE"
+}

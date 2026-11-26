@@ -1,0 +1,10 @@
+Copyright (c) 2026 J Tools. All rights reserved.
+
+This repository is published so that the contracts J Tools uses on BNB Smart Chain
+can be reviewed. No permission is granted to copy, modify, distribute, deploy or use
+any part of this repository, in whole or in part, without prior written permission
+from J Tools.
+
+The files in contracts/ keep the SPDX identifier they were compiled and deployed with,
+because that header is part of the deployed source. Third-party code they import
+(OpenZeppelin Contracts) remains under its own MIT license.

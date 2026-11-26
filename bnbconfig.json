@@ -1,0 +1,25 @@
+{
+  "project": "J Tools",
+  "website": "https://j.tools",
+  "networks": {
+    "bscMainnet": {
+      "name": "BNB Smart Chain Mainnet",
+      "chainId": 56,
+      "currency": "BNB",
+      "rpcUrl": "https://bsc-dataseed.bnbchain.org",
+      "explorer": "https://bscscan.com"
+    }
+  },
+  "compiler": {
+    "solc": "0.8.28",
+    "optimizer": { "enabled": true, "runs": 200 },
+    "evmVersion": "cancun"
+  },
+  "contracts": {
+    "TokenFactory": "0xD4C724AcDBE0C7ED0aa0fbf38C71285Df2C92419",
+    "StandardTokenDeployer": "0xcaa882852621ced5986c03f80fee4446cB824015",
+    "BurnableTokenDeployer": "0x99AD28484fbcB432FE5C6013C45A04ebfA0c5A3e",
+    "MultiSender": "0x392E896Dd93710AA76796EEAd118b3A387Ec570A",
+    "LockFactory": "0xE1164144690698E13736fd577f1753f32BEbAF82"
+  }
+}
